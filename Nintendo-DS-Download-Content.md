@@ -1,11 +1,15 @@
-Note: In certain games, the server will return a specific DLC based on the date set on your DS. Most notably, the Pokémon Mystery Gifts. To access specific items in cases like these, you will need to follow a simple process:
+Note: In certain games, the server will return a specific DLC based on the date set on your DS. Most notably, the Pokémon Mystery Gifts.
 
-1. Find the code for your game. One option is by looking at the code on the front of your retail cartridge. For example, Pokémon Platinum (US) has the code "NTR-CPUE-USA". The code you want is the four-letter one in  the middle, in this case "CPUE".
+Currently, Generation 4 Pokémon Mystery Gifts will be distributed according to their original distribution date on the real Nintendo Wi-Fi Connection service. For more information on how this works with the DWC Network Server Emulator, as well as a full list of Mystery Gifts that you can receive, please check the [[Generation 4 Pokémon Mystery Gifts]] page.
+
+For any other game that supports DLC, to access specific items in cases like these, you will need to follow a simple process:
+
+1. Find the code for your game. One option is by looking at the code on the front of your retail cartridge. For example, Pokémon White (US) has the code "TWL-IRAO-USA". The code you want is the four-letter one in  the middle, in this case "IRAO".
 2. Go to the "dlc" folder in the repository, and locate the folder named with this four-letter code. Open it.
 3. Find the specific DLC item you want in the "_list.txt" document located in the folder. Note its line number.
 4. Now set your DS system date to the day of the year matching this number.
 
-For example, if I wanted item number 8 for Pokémon Platinum, I would set the date to the 8th of January. If I wanted item number 42 for Pokémon Diamond, I would set the date to the 11th of February. Note that for numbers higher than 59, the year will have an effect, as day 60 can be either the 29th of February or the 1st of March depending on whether you choose a leap year. 
+For example, if I wanted item number 8 for Pokémon White, I would set the date to the 8th of January. If I wanted item number 42 for Pokémon Black, I would set the date to the 11th of February. Note that for numbers higher than 59, the year will have an effect, as day 60 can be either the 29th of February or the 1st of March depending on whether you choose a leap year. 
 
 ***
 
@@ -26,21 +30,21 @@ Download content for the following games is available on the public test server:
 | ABZP | Bleach - Dark Souls (Europe) (En,Fr,De,Es,It) |
 | AD9E | Draglade (USA) |
 | AD9J | Custom Beat Battle - Draglade (Japan) |
-| ADAD | Pokemon - Diamant-Edition (Germany) |
-| [ADAE](https://pastebin.com/XnhXCU3q) | Pokemon - Diamond Version (USA) |
-| ADAF | Pokemon - Version Diamant (France) |
-| ADAI | Pokemon - Versione Diamante (Italy) |
+| ADAD | Pokémon - Diamant-Edition (Germany) |
+| ADAE | Pokémon - Diamond Version (USA) |
+| ADAF | Pokémon - Version Diamant (France) |
+| ADAI | Pokémon - Versione Diamante (Italy) |
 | ADAJ | Pocket Monsters - Diamond (Japan) |
 | ADAK | Pocket Monsters DP - Dialga (Korea) |
-| ADAS | Pokemon - Edicion Diamante (Spain) |
+| ADAS | Pokémon - Edicion Diamante (Spain) |
 | ALKJ | Bokura no Taiyou - Django & Sabata (Japan) |
-| APAD | Pokemon - Perl-Edition (Germany) |
-| [APAE](https://pastebin.com/MLBy0zTh) | Pokemon - Pearl Version (Europe) |
-| APAF | Pokemon - Version Perle (France) |
-| APAI | Pokemon - Versione Perla (Italy) |
+| APAD | Pokémon - Perl-Edition (Germany) |
+| APAE | Pokémon - Pearl Version (Europe) |
+| APAF | Pokémon - Version Perle (France) |
+| APAI | Pokémon - Versione Perla (Italy) |
 | APAJ | Pocket Monsters - Pearl (Japan) |
 | APAK | Pocket Monsters DP - Palkia (Korea) |
-| APAS | Pokemon - Edicion Perla (Spain) |
+| APAS | Pokémon - Edicion Perla (Spain) |
 | ARTJ | Shin Lucky Star Moe Drill - Tabidachi (Japan) |
 | AWGJ | Jet Impulse (Japan) |
 | AXBJ | Daigassou! Band-Brothers DX (Japan) |
@@ -53,9 +57,9 @@ Download content for the following games is available on the public test server:
 | AZLJ | Wagamama Fashion - Girls Mode (Japan) |
 | AZLP | Nintendo Presents - Style Boutique (Europe) (En,Fr,De,Es,It) |
 | B2KJ | Ni no Kuni - Shikkoku no Madoushi (Japan) |
-| B3RE | Pokemon Ranger - Guardian Signs (USA) |
-| B3RJ | Pokemon Ranger - Hikari no Kiseki (Japan) |
-| B3RP | Pokemon Ranger - Guardian Signs (Europe) (En,Fr,De,Es,It) |
+| B3RE | Pokémon Ranger - Guardian Signs (USA) |
+| B3RJ | Pokémon Ranger - Hikari no Kiseki (Japan) |
+| B3RP | Pokémon Ranger - Guardian Signs (Europe) (En,Fr,De,Es,It) |
 | B8TJ | Coropata (Japan) |
 | BE8J | Inazuma Eleven 3 - Sekai e no Chousen!! - Spark (Japan) |
 | BEBD | Inazuma Eleven 2 - Eissturm (Germany) |
@@ -88,9 +92,9 @@ Download content for the following games is available on the public test server:
 | BYYJ | Yu-Gi-Oh! 5D's - World Championship 2011 - Over the Nexus (Japan) (En,Ja,Fr,De,Es,It) |
 | BYYP | Yu-Gi-Oh! 5D's - World Championship 2011 - Over the Nexus (Europe) (En,Ja,Fr,De,Es,It) |
 | BZQJ | Zac to Ombra - Maboroshi no Yuuenchi (Japan) |
-| C2SE | Pokemon Mystery Dungeon - Explorers of Sky (USA) |
-| C2SJ | Pokemon Fushigi no Dungeon - Sora no Tankentai (Japan) |
-| C2SP | Pokemon Mystery Dungeon - Explorers of Sky (Europe) (En,Fr,De,Es,It) |
+| C2SE | Pokémon Mystery Dungeon - Explorers of Sky (USA) |
+| C2SJ | Pokémon Fushigi no Dungeon - Sora no Tankentai (Japan) |
+| C2SP | Pokémon Mystery Dungeon - Explorers of Sky (Europe) (En,Fr,De,Es,It) |
 | C3JE | Professor Layton and the Unwound Future (USA) |
 | C3JJ | Layton Kyouju to Saigo no Jikan Ryokou (Japan) |
 | C3JP | Professor Layton and the Lost Future (Europe) |
@@ -101,13 +105,13 @@ Download content for the following games is available on the public test server:
 | C6PP | Picross 3D (Europe) (En,Fr,De,Es,It) |
 | CD9J | Custom Beat Battle - Draglade 2 (Japan) |
 | CN2J | Nobunaga no Yabou DS 2 (Japan) |
-| CPUD | Pokemon - Platin-Edition (Germany) |
-| [CPUE](https://pastebin.com/z3CwgBTV) | Pokemon - Platinum Version (USA) |
-| CPUF | Pokemon - Version Platine (France) |
-| CPUI | Pokemon - Versione Platino (Italy) |
+| CPUD | Pokémon - Platin-Edition (Germany) |
+| CPUE | Pokémon - Platinum Version (USA) |
+| CPUF | Pokémon - Version Platine (France) |
+| CPUI | Pokémon - Versione Platino (Italy) |
 | CPUJ | Pocket Monsters - Platinum (Japan) |
 | CPUK | Pocket Monsters Pt - Giratina (Korea) |
-| CPUS | Pokemon - Edicion Platino (Spain) |
+| CPUS | Pokémon - Edicion Platino (Spain) |
 | CT6J | Tacticslayer - Retainer Guard Senki (Japan) |
 | CVZJ | Blazer Drive (Japan) |
 | CXME | Monster Racers (USA) (En,Fr,Es) |
@@ -115,32 +119,32 @@ Download content for the following games is available on the public test server:
 | CY8E | Yu-Gi-Oh! 5D's - Stardust Accelerator - World Championship 2009 (USA) (En,Ja,Fr,De,Es,It) |
 | CY8J | Yu-Gi-Oh! 5D's - Stardust Accelerator - World Championship 2009 (Japan) (En,Ja,Fr,De,Es,It) |
 | CY8P | Yu-Gi-Oh! 5D's - Stardust Accelerator - World Championship 2009 (Europe) (En,Ja,Fr,De,Es,It) |
-| IPGD | Pokemon - Silberne Edition SoulSilver (Germany) |
-| [IPGE](https://pastebin.com/GeP5TN9c) | Pokemon - SoulSilver Version (USA) |
-| IPGF | Pokemon - Version Argent SoulSilver (France) |
-| IPGI | Pokemon - Versione Argento SoulSilver (Italy) |
+| IPGD | Pokémon - Silberne Edition SoulSilver (Germany) |
+| IPGE | Pokémon - SoulSilver Version (USA) |
+| IPGF | Pokémon - Version Argent SoulSilver (France) |
+| IPGI | Pokémon - Versione Argento SoulSilver (Italy) |
 | IPGJ | Pocket Monsters - SoulSilver (Japan) |
 | IPGK | Pocket Monsters - SoulSilver (Korea) |
-| IPGS | Pokemon - Edicion Plata SoulSilver (Spain) |
-| IPKD | Pokemon - Goldene Edition HeartGold (Germany) |
-| [IPKE](https://pastebin.com/314NDegu) | Pokemon - HeartGold Version (USA) |
-| IPKF | Pokemon - Version Or HeartGold (France) |
-| IPKI | Pokemon - Versione Oro HeartGold (Italy) |
+| IPGS | Pokémon - Edicion Plata SoulSilver (Spain) |
+| IPKD | Pokémon - Goldene Edition HeartGold (Germany) |
+| IPKE | Pokémon - HeartGold Version (USA) |
+| IPKF | Pokémon - Version Or HeartGold (France) |
+| IPKI | Pokémon - Versione Oro HeartGold (Italy) |
 | IPKJ | Pocket Monsters - HeartGold (Japan) |
 | IPKK | Pocket Monsters - HeartGold (Korea) |
-| IPKS | Pokemon - Edicion Oro HeartGold (Spain) |
+| IPKS | Pokémon - Edicion Oro HeartGold (Spain) |
 | IRAJ | Pocket Monsters - White (Japan) (NDSi Enhanced) |
 | IRAK | Pocket Monsters - White (Korea) (NDSi Enhanced) |
-| IRAO | Pokemon - White Version (USA, Europe) (NDSi Enhanced) |
+| IRAO | Pokémon - White Version (USA, Europe) (NDSi Enhanced) |
 | IRBJ | Pocket Monsters - Black (Japan) (NDSi Enhanced) |
 | IRBK | Pocket Monsters - Black (Korea) (NDSi Enhanced) |
-| IRBO | Pokemon - Black Version (USA, Europe) (NDSi Enhanced) |
+| IRBO | Pokémon - Black Version (USA, Europe) (NDSi Enhanced) |
 | IRDJ | Pocket Monsters - White 2 (Japan) (NDSi Enhanced) |
 | IRDK | Pocket Monsters - White 2 (Korea) (NDSi Enhanced) |
-| IRDO | Pokemon - White Version 2 (USA, Europe) (NDSi Enhanced) |
+| IRDO | Pokémon - White Version 2 (USA, Europe) (NDSi Enhanced) |
 | IREJ | Pocket Monsters - Black 2 (Japan) (NDSi Enhanced) |
 | IREK | Pocket Monsters - Black 2 (Korea) (NDSi Enhanced) |
-| IREO | Pokemon - Black Version 2 (USA, Europe) (NDSi Enhanced) |
+| IREO | Pokémon - Black Version 2 (USA, Europe) (NDSi Enhanced) |
 | TB4J | Tongari Boushi to Oshare na Mahou Tsukai (Japan) |
 | TGBJ | One Piece Gigant Battle 2 - Shin Sekai (Japan) |
 | UORE | WarioWare - D.I.Y. (USA) |
@@ -157,9 +161,9 @@ Download content for the following games is available on the public test server:
 | VP4J | Power Pro Kun Pocket 14 (Japan) (NDSi Enhanced) |
 | VPLJ | Power Pro Kun Pocket 13 (Japan) (NDSi Enhanced) |
 | VPTJ | Power Pro Kun Pocket 12 (Japan) (NDSi Enhanced) |
-| VPYJ | Pokemon Plus - Nobunaga no Yabou (Japan) (NDSi Enhanced) |
-| VPYP | Pokemon Conquest (Europe) (NDSi Enhanced) |
-| VPYT | Pokemon Conquest (USA, Australia) (NDSi Enhanced) |
+| VPYJ | Pokémon Plus - Nobunaga no Yabou (Japan) (NDSi Enhanced) |
+| VPYP | Pokémon Conquest (Europe) (NDSi Enhanced) |
+| VPYT | Pokémon Conquest (USA, Australia) (NDSi Enhanced) |
 | YBND | Bibliothek der Klassischen Buecher (Germany) |
 | YBNE | 100 Classic Books (USA) |
 | YBNF | 100 Livres Classiques (France) |
@@ -171,14 +175,14 @@ Download content for the following games is available on the public test server:
 | YDQP | Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It) |
 | YEEJ | Inazuma Eleven (Japan) |
 | YEEP | Inazuma Eleven (Europe) |
-| YFTE | Pokemon Mystery Dungeon - Explorers of Time (USA) |
-| YFTJ | Pokemon Fushigi no Dungeon - Toki no Tankentai (Japan) |
-| YFTK | Pokemon Bulgasaui Dungeon - Siganui Tamheomdae (Korea) |
-| YFTP | Pokemon Mystery Dungeon - Explorers of Time (Europe) (En,Fr,De,Es,It) |
-| YFYE | Pokemon Mystery Dungeon - Explorers of Darkness (USA) |
-| YFYJ | Pokemon Fushigi no Dungeon - Yami no Tankentai (Japan) |
-| YFYK | Pokemon Bulgasaui Dungeon - Eodumui Tamheomdae (Korea) |
-| YFYP | Pokemon Mystery Dungeon - Explorers of Darkness (Europe) (En,Fr,De,Es,It) |
+| YFTE | Pokémon Mystery Dungeon - Explorers of Time (USA) |
+| YFTJ | Pokémon Fushigi no Dungeon - Toki no Tankentai (Japan) |
+| YFTK | Pokémon Bulgasaui Dungeon - Siganui Tamheomdae (Korea) |
+| YFTP | Pokémon Mystery Dungeon - Explorers of Time (Europe) (En,Fr,De,Es,It) |
+| YFYE | Pokémon Mystery Dungeon - Explorers of Darkness (USA) |
+| YFYJ | Pokémon Fushigi no Dungeon - Yami no Tankentai (Japan) |
+| YFYK | Pokémon Bulgasaui Dungeon - Eodumui Tamheomdae (Korea) |
+| YFYP | Pokémon Mystery Dungeon - Explorers of Darkness (Europe) (En,Fr,De,Es,It) |
 | YG8E | Yu-Gi-Oh! - World Championship 2008 (USA) (En,Ja) |
 | YKRJ | Culdcept DS (Japan) |
 | YLTE | Professor Layton and the Diabolical Box (USA) |
@@ -189,9 +193,9 @@ Download content for the following games is available on the public test server:
 | YNNE | Magician's Quest - Mysterious Times (USA) (En,Fr,Es) |
 | YNNJ | Tongari Boushi to Mahou no 365-nichi (Japan) |
 | YNNP | Enchanted Folk and the School of Wizardry (Europe) (En,Fr,De,Es,It) |
-| YP2E | Pokemon Ranger - Shadows of Almia (USA) |
-| YP2J | Pokemon Ranger - Batonnage (Japan) |
-| YP2P | Pokemon Ranger - Shadows of Almia (Europe) (En,Fr,De,Es,It) |
+| YP2E | Pokémon Ranger - Shadows of Almia (USA) |
+| YP2J | Pokémon Ranger - Batonnage (Japan) |
+| YP2P | Pokémon Ranger - Shadows of Almia (Europe) (En,Fr,De,Es,It) |
 | YSUJ | Sudoku DS - Nikoli no 'Sudoku' Ketteiban (Japan) |
 | YV4E | Spectrobes - Beyond the Portals (USA) |
 | YV4P | Spectrobes - Beyond the Portals (Europe) (En,Fr,De,Es,It,Nl) |
